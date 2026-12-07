@@ -7,3 +7,8 @@ db.products.updateMany(
   { $set: { price: 899 } },
   { $inc: { stock: 10 } },
 );
+
+db.products.updateOne(
+  { name: "Mechanical Keyboard" },
+  { $set: { price: 2299 } },
+);
