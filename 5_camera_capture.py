@@ -4,6 +4,8 @@ import cv2
 #for accessing the camera, 0 default laptop webcam
 camera=cv2.VideoCapture(0)
 
+photoCount = 0
+
 if not camera.isOpened():
     print("Error while opeining camera")
 else:
@@ -27,7 +29,8 @@ else:
         if key==32:#space key=32
 
             #imwrite() saves image to folder, first argument is file name and second is image to be saved
-            cv2.imwrite("captured_image.jpg",frame)
+            photoCount +=1
+            cv2.imwrite(f"captured_image_{photoCount}.jpg",frame)
             print("Image captured successfully")
             break
         elif key==27: #esc key=27
