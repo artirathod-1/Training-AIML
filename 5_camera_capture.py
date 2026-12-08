@@ -1,3 +1,4 @@
+#openCV library is used here
 import cv2
 
 #for accessing the camera, 0 default laptop webcam
