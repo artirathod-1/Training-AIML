@@ -17,10 +17,6 @@ print("Average Salary:", df['Monthly_Salary'].mean())
 print("Average Experience:", df['Experience_Years'].mean())
 print("\nAverage Salary by Department:\n", df.groupby('Department')['Monthly_Salary'].mean())
 
-print("\nDepartments:", df['Department'].unique())
-print("Education Levels:", df['Education_Level'].unique())
-print("Cities:", df['City'].unique())
-
 features = ['Department', 'Experience_Years', 'Education_Level']
 target = 'Monthly_Salary'
 
