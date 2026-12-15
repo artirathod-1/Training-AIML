@@ -1,4 +1,4 @@
-# Python Basics – Simple Calculator
+# Basic Python – Simple Calculator
 
 ## Objective
 
