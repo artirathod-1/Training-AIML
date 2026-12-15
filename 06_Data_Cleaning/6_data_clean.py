@@ -1,5 +1,5 @@
 import pandas as pd
-df=pd.read_csv("Sleep_h&l_dataset.csv")
+df=pd.read_csv("data/Sleep_h&l_dataset.csv")
 
 print("Original DataFrame:")
 print(df.head())
@@ -11,7 +11,7 @@ print(df.head())
 
 #removing duplicates
 df=df.drop_duplicates()
-print("\nAfter removing duplicates:",)
+print("\nAfter removing duplicates:")
 print(df.head())
-df.to_csv("Cleaned_Sleep_h&l_dataset.csv", index=False)
+df.to_csv("data/Cleaned_Sleep_h&l_dataset.csv", index=False)
 print(df.head())
