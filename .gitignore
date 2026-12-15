@@ -1,4 +1,14 @@
+# Virtual Environment
 .venv/
+venv/
+
+# Python Cache Files
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Environment Variables
 .env
+
+# Windows System Files
+Thumbs.db
+Desktop.ini
