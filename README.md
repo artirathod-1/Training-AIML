@@ -22,15 +22,14 @@ It covers Python programming, databases, API integration, computer vision, data 
 
 ## Projects
 
-| No. | Project                    | Description                                                |
-| --- | -------------------------- | ---------------------------------------------------------- |
-| 01  | Basic Python               | Python programming fundamentals                            |
-| 02  | MySQL Workbench            | Database queries                                           |
-| 03  | MongoDB CRUD               | Create, Read, Update and Delete operations                 |
-| 04  | API Requests               | GET and POST API requests                                  |
-| 05  | Camera Capture             | Capture images using OpenCV                                |
-| 06  | Data Cleaning              | Clean a dataset using Pandas                               |
-| 07  | Employee Salary Prediction | Data analysis and salary prediction using Machine Learning |
+Project
+01 Basic Python               : Python programming fundamentals                           
+02 MySQL Workbench            : Database queries                                          
+03 MongoDB CRUD               : Create, Read, Update and Delete operations                
+04 API Requests               : GET and POST API requests                                 
+05 Camera Capture             : Capture images using OpenCV                               
+06 Data Cleaning              : Clean a dataset using Pandas                              
+07 Employee Salary Prediction : Data analysis and salary prediction using Machine Learning
 
 ## Project Structure
 
