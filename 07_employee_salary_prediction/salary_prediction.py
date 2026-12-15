@@ -6,10 +6,10 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 
-df = pd.read_csv("data/employee_salary_dataset.csv")
+df = pd.read_csv("07_Employee_Salary_Prediction/Data/raw/employee_salary_dataset.csv")
 df = df.dropna().drop_duplicates()
 df = df[df['Monthly_Salary'] >= 0]
-df.to_csv("data/Cleaned_employee_salary_dataset.csv", index=False)
+df.to_csv("07_Employee_Salary_Prediction/Data/processed/Cleaned_employee_salary_dataset.csv", index=False)
 print("Shape of the dataset:", df.shape)
 
 print("Maximum Salary:", df['Monthly_Salary'].max())

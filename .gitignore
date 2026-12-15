@@ -12,3 +12,7 @@ __pycache__/
 # Windows System Files
 Thumbs.db
 Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
